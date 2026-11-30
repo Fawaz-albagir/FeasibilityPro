@@ -1,6 +1,8 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/FeasibilityPro.App/FeasibilityPro.App.csproj" />
     <Project Path="src/FeasibilityPro.Core/FeasibilityPro.Core.csproj" />
+    <Project Path="src/FeasibilityPro.ViewModels/FeasibilityPro.ViewModels.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/FeasibilityPro.Tests/FeasibilityPro.Tests.csproj" />
